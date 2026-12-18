@@ -21,7 +21,7 @@ mr-boxington = { version = "2.2.0", workflow = "release.yml@refs/heads/main" }
 "npm:czg" = "1.14.1"
 "cargo:knope" = "0.24.0"
 "npm:pyright" = "1.1.414"
-"npm:typescript" = "7.0.2"
+"npm:typescript" = "7.1.2"
 
 [tool_alias]
 # The npm backend skips pnpm 12's install script, leaving a placeholder launcher
