@@ -26,6 +26,8 @@ require("lazy").setup({
     version = false, -- always use the latest git commit
     -- version = "*", -- try installing the latest stable version for plugins that support semver
   },
+  -- lazy defaults to unlimited off Windows; ~50 parallel git jobs ran into git.timeout
+  concurrency = 8,
   install = { colorscheme = { "tokyonight", "habamax" } },
   change_detection = { enabled = true, notify = false }, -- automatically check for config file changes and reload the ui
   checker = { enabled = true, notify = false }, -- automatically check for plugin updates
