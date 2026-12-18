@@ -69,7 +69,7 @@ If you can describe the fix in one sentence, just do the fix. When deferring, br
   - Merge — only on an explicit ask. Green CI / review ≠ merge. Auto-merge only if asked at PR create or later.
 - Never `git config` inside a repo you did not create. Isolate fixture git with `git -c …` or a command-prefix / subshell `GIT_CONFIG_GLOBAL` (not `export` — Cursor's shell keeps environment variables, and a blank global config skips `commit.gpgSign`). Before a real `git commit`, `GIT_CONFIG_GLOBAL` and `GIT_CONFIG_NOSYSTEM` are unset. After write access, check `git config --local --list` and `git log --format='%an <%ae>'` before push — a local identity survives cleanup and mis-authors commits. After the commit, `git log -1 --format='%G?'` is not `N`.
 - Never `git checkout --` / `git restore` on a file with other unstaged work; restore temp mutations from a copy taken first. Measured: one `sed` revert wiped three unrelated edits.
-- Beads: close at `ship it` (or on `push it` for a new follow-up bead), not at merge, then `bd dolt push`. The bead↔commit link is the `Closes <id>` trailer; history is `bd history <id> --events`. Until merge, Dolt says closed while main lacks the code, so don't start dependents from `bd ready` early.
+- Beads, in a repo with a `.beads/` directory: close at `ship it` (or on `push it` for a new follow-up bead), not at merge, then `bd dolt push`. The bead↔commit link is the `Closes <id>` trailer; history is `bd history <id> --events`. Until merge, Dolt says closed while main lacks the code, so don't start dependents from `bd ready` early.
 
 # CI
 
