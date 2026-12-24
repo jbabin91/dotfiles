@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "skills": ["~/.claude/plugins/marketplaces/oakoss/plugins/pr-kit/skills"],
+  "policies": [
+    { "action": "experimental.tool.auto", "resource": "shell:*git push*", "effect": "deny" },
+    { "action": "experimental.tool.auto", "resource": "shell:*git -C * push*", "effect": "deny" },
+    { "action": "experimental.tool.auto", "resource": "shell:*gh pr create*", "effect": "deny" },
+    { "action": "experimental.tool.auto", "resource": "shell:*gh pr merge*", "effect": "deny" }
+  ]
+}

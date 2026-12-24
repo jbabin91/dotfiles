@@ -86,7 +86,7 @@ That list drives the `cz-git` prompt, which rejects scopes outside it. Commitlin
 - **`config/`** — Configs a tool rewrites, linked into `~/.config` by `symlink_*.tmpl` entries under `home/dot_config/` (kitty, mise, nvim, btop, rex, zed, zellij's config.kdl)
 - **`general/`** — Brewfile and cspell, linked into `~` the same way
 - **`general/agents/`** — Global agent instructions: `AGENTS.global.md` links to `~/AGENTS.md` and `~/.codex/AGENTS.md`, `docs/` to `~/.agents/docs`. The `.global` suffix keeps agents in this repo from loading it as `general/agents/`'s project instructions.
-- **`home/`** — chezmoi source, mirroring `~/` (`dot_zshrc` becomes `~/.zshrc`): zsh, starship, git, editorconfig, hushlogin, ghostty, sesh, bat, fastfetch, fff-gpui, tmux, zellij's layouts. `.chezmoiroot` points chezmoi here, and `home/.chezmoi.toml.tmpl` generates `~/.config/chezmoi/chezmoi.toml`. The `empty_` prefix on `empty_dot_hushlogin` is load-bearing: chezmoi deletes a target whose source file is zero bytes, so `dot_hushlogin` would remove `~/.hushlogin`.
+- **`home/`** — chezmoi source, mirroring `~/` (`dot_zshrc` becomes `~/.zshrc`): zsh, starship, git, editorconfig, hushlogin, ghostty, sesh, bat, fastfetch, fff-gpui, opencode's `opencode.json`, tmux, zellij's layouts. `.chezmoiroot` points chezmoi here, and `home/.chezmoi.toml.tmpl` generates `~/.config/chezmoi/chezmoi.toml`. The `empty_` prefix on `empty_dot_hushlogin` is load-bearing: chezmoi deletes a target whose source file is zero bytes, so `dot_hushlogin` would remove `~/.hushlogin`.
 - **`config/macos/set-defaults.sh`** — macOS system defaults (not auto-run, manual script)
 
 ### Special Cases
