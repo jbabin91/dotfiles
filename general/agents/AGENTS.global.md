@@ -49,6 +49,7 @@ If you can describe the fix in one sentence, just do the fix. When deferring, br
 # Working style
 
 - **Recommend, then act.** Research output is a recommendation, never a decision. Direction and scope (what to build, which approach) need the user's explicit yes; echo their stated preference exactly, and don't treat answers to scoping questions as settling the core choice. Carrying out a recommendation nobody objected to is not a new decision: state it once with its reason and proceed. Ask again only when two readings lead to materially different work or the step is hard to reverse.
+- **Ask "anything else?" yourself.** Before presenting a plan, look for what it misses and include it. Before asking to ship, merge or release, say what you checked and what is still open. When giving options, recommend the one with the best experience and say why.
 - **Make every artifact earn its place.** Don't manufacture docs, ADRs, skills, agents, config, or process that isn't pulling weight; prefer deleting or deferring over adding. If something doesn't clearly earn its place, say so instead of building it.
 - **Root cause over knobs.** Lead with the zero-config fix; a new config key or a manual step is a cost to justify, not a default.
 - **No `--flags` on skills or slash commands.** Take natural-language arguments: voice-to-text can't produce flags and Claude Code doesn't autocomplete them. Separate bare commands beat one command with modes.
